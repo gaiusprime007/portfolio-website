@@ -1,173 +1,88 @@
-<!DOCTYPE html>
-<html class="dark" lang="en"><head>
-<meta charset="utf-8"/>
-<title>Stitch Design</title>
-<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
-<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
-<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Space+Grotesk%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "primary": "#13a4ec",
-            "background-light": "#f6f7f8",
-            "background-dark": "#101c22",
-          },
-          fontFamily: {
-            "display": ["Space Grotesk"]
-          },
-          borderRadius: {
-            "DEFAULT": "0.25rem",
-            "lg": "0.5rem",
-            "xl": "0.75rem",
-            "full": "9999px"
-          },
-        },
-      },
-    }
-  </script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
-</head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
-<div class="flex flex-col min-h-screen">
-<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
-<div class="container mx-auto px-4">
-<div class="flex items-center justify-between h-16 border-b border-slate-200 dark:border-slate-800">
-<div class="flex items-center gap-4">
-<span class="text-primary text-2xl">
-<svg class="feather feather-code" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
-<polyline points="16 18 22 12 16 6"></polyline>
-<polyline points="8 6 2 12 8 18"></polyline>
-</svg>
-</span>
-<h2 class="text-xl font-bold text-slate-900 dark:text-white">AppDev Portfolio</h2>
-</div>
-<nav class="hidden md:flex items-center gap-8">
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Projects</a>
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
-</nav>
-<button class="hidden md:flex items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg hover:bg-primary/90 transition-all">
-<span>Resume</span>
-</button>
-<button class="md:hidden text-slate-900 dark:text-white">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-</div>
-</header>
+{% extends "base.html" %}
+
+
+{% block content %}
 <main class="flex-grow container mx-auto px-4 py-12">
-<div class="max-w-4xl mx-auto">
-<section class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-16">
-<div class="w-40 h-40 rounded-full overflow-hidden shadow-xl flex-shrink-0">
-<img alt="Ethan Carter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0pYKGnV0WjKVC-bhyAHsqAG-U6ypUfBlnxN5YQZGs9eIAZ2HfPNV7aYJ1b9PG2fB8QG6aSMlzFWnEk-zT1Dln11L-0wbAxDnDQ4zlgOYKh_DUgKEdVHvw3n-fr73J4_5xb8ueYUzA1Q9GjUyq2nFuL3RssklHf4TGaoUrfGftSbodgv77taDqOcoizJ1l8qDjxZUYIHgawVNN1dbijUH4ZHQCoK_s0gLdV2DEHBUNi5HbeiqWOPEnzeX50oNCDLR7dExlxAaxk5b_"/>
-</div>
-<div class="text-center md:text-left">
-<h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-2">Ethan Carter</h1>
-<p class="text-lg text-primary font-medium mb-1">Mobile App Developer</p>
-<p class="text-slate-500 dark:text-slate-400">Based in San Francisco, CA</p>
-</div>
-</section>
-<section class="mb-12">
-<p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-            I'm Ethan Carter, a mobile app developer with a passion for creating intuitive and engaging user experiences. My journey in tech began with a fascination for how mobile apps could solve everyday problems and connect people in meaningful ways. This curiosity led me to pursue a career in app development, where I've had the privilege of working on a variety of projects, from small startups to large enterprises.
-          </p>
-</section>
-<section class="mb-16 text-center">
-<a class="inline-flex items-center justify-center rounded-lg h-12 px-8 bg-primary text-white text-base font-bold shadow-lg hover:bg-primary/90 transition-all" href="#">
-<span class="material-symbols-outlined mr-2">download</span>
-<span>Download Resume</span>
-</a>
-</section>
-<section class="mb-16">
-<h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8">My Journey</h2>
-<div class="relative pl-8 border-l-2 border-slate-200 dark:border-slate-800">
-<div class="space-y-12">
-<div class="relative">
-<div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
-<p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Senior Mobile App Developer at Tech Innovators Inc.</p>
-<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2018 - Present</p>
-<p class="text-slate-600 dark:text-slate-400">Leading development of flagship iOS and Android applications, mentoring junior developers, and collaborating with cross-functional teams to define, design, and ship new features.</p>
-</div>
-<div class="relative">
-<div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
-<p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Mobile App Developer at Startup X</p>
-<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2016 - 2018</p>
-<p class="text-slate-600 dark:text-slate-400">Built and maintained mobile applications from the ground up, contributing to a 50% increase in user engagement through performance optimizations and UI/UX improvements.</p>
-</div>
-<div class="relative">
-<div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
-<p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Freelance Mobile App Developer</p>
-<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2014 - 2016</p>
-<p class="text-slate-600 dark:text-slate-400">Developed custom mobile solutions for various clients, managing projects from conception to launch on the App Store and Google Play.</p>
-</div>
-<div class="relative">
-<div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
-<p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Bachelor of Science in Computer Science</p>
-<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">University of California, Berkeley | 2010 - 2014</p>
-<p class="text-slate-600 dark:text-slate-400">Focused on software engineering, data structures, and algorithms, laying the foundation for a career in mobile development.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="mb-16">
-<h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8">Skills &amp; Interests</h2>
-<div class="grid md:grid-cols-2 gap-x-12 gap-y-8">
-<div>
-<h3 class="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-4">Professional Skills</h3>
-<div class="flex flex-wrap gap-2">
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">iOS Development</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Android Development</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Swift</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Kotlin</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">React Native</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">UI/UX Design</span>
-<span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Agile</span>
-</div>
-</div>
-<div>
-<h3 class="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-4">Personal Interests</h3>
-<div class="flex flex-wrap gap-2">
-<span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Photography</span>
-<span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Hiking</span>
-<span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Reading</span>
-<span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Traveling</span>
-<span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Tech Trends</span>
-</div>
-</div>
-</div>
-</section>
-</div>
+  <div class="max-w-4xl mx-auto">
+    <section class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-16">
+      <div class="w-40 h-40 rounded-full overflow-hidden shadow-xl flex-shrink-0">
+        <img alt="Ethan Carter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0pYKGnV0WjKVC-bhyAHsqAG-U6ypUfBlnxN5YQZGs9eIAZ2HfPNV7aYJ1b9PG2fB8QG6aSMlzFWnEk-zT1Dln11L-0wbAxDnDQ4zlgOYKh_DUgKEdVHvw3n-fr73J4_5xb8ueYUzA1Q9GjUyq2nFuL3RssklHf4TGaoUrfGftSbodgv77taDqOcoizJ1l8qDjxZUYIHgawVNN1dbijUH4ZHQCoK_s0gLdV2DEHBUNi5HbeiqWOPEnzeX50oNCDLR7dExlxAaxk5b_" />
+      </div>
+      <div class="text-center md:text-left">
+        <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-2">Ethan Carter</h1>
+        <p class="text-lg text-primary font-medium mb-1">Mobile App Developer</p>
+        <p class="text-slate-500 dark:text-slate-400">Based in San Francisco, CA</p>
+      </div>
+    </section>
+    <section class="mb-12">
+      <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+        I'm Ethan Carter, a mobile app developer with a passion for creating intuitive and engaging user experiences. My journey in tech began with a fascination for how mobile apps could solve everyday problems and connect people in meaningful ways. This curiosity led me to pursue a career in app development, where I've had the privilege of working on a variety of projects, from small startups to large enterprises.
+      </p>
+    </section>
+    <section class="mb-16 text-center">
+      <a class="inline-flex items-center justify-center rounded-lg h-12 px-8 bg-primary text-white text-base font-bold shadow-lg hover:bg-primary/90 transition-all" href="#">
+        <span class="material-symbols-outlined mr-2">download</span>
+        <span>Download Resume</span>
+      </a>
+    </section>
+    <section class="mb-16">
+      <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8">My Journey</h2>
+      <div class="relative pl-8 border-l-2 border-slate-200 dark:border-slate-800">
+        <div class="space-y-12">
+          <div class="relative">
+            <div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+            <p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Senior Mobile App Developer at Tech Innovators Inc.</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2018 - Present</p>
+            <p class="text-slate-600 dark:text-slate-400">Leading development of flagship iOS and Android applications, mentoring junior developers, and collaborating with cross-functional teams to define, design, and ship new features.</p>
+          </div>
+          <div class="relative">
+            <div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+            <p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Mobile App Developer at Startup X</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2016 - 2018</p>
+            <p class="text-slate-600 dark:text-slate-400">Built and maintained mobile applications from the ground up, contributing to a 50% increase in user engagement through performance optimizations and UI/UX improvements.</p>
+          </div>
+          <div class="relative">
+            <div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+            <p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Freelance Mobile App Developer</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-2">2014 - 2016</p>
+            <p class="text-slate-600 dark:text-slate-400">Developed custom mobile solutions for various clients, managing projects from conception to launch on the App Store and Google Play.</p>
+          </div>
+          <div class="relative">
+            <div class="absolute -left-[34px] top-1.5 h-4 w-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+            <p class="text-lg font-semibold text-slate-800 dark:text-slate-100">Bachelor of Science in Computer Science</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-2">University of California, Berkeley | 2010 - 2014</p>
+            <p class="text-slate-600 dark:text-slate-400">Focused on software engineering, data structures, and algorithms, laying the foundation for a career in mobile development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mb-16">
+      <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8">Skills &amp; Interests</h2>
+      <div class="grid md:grid-cols-2 gap-x-12 gap-y-8">
+        <div>
+          <h3 class="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-4">Professional Skills</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">iOS Development</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Android Development</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Swift</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Kotlin</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">React Native</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">UI/UX Design</span>
+            <span class="bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded">Agile</span>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-slate-800 dark:text-slate-100 mb-4">Personal Interests</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Photography</span>
+            <span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Hiking</span>
+            <span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Reading</span>
+            <span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Traveling</span>
+            <span class="bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-sm font-medium px-3 py-1 rounded">Tech Trends</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
-<footer class="bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
-<div class="container mx-auto px-4 py-8">
-<div class="flex flex-col items-center justify-center gap-6">
-<div class="flex justify-center gap-6">
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="#">
-<svg class="feather feather-twitter" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-<path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
-</svg>
-</a>
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="#">
-<svg class="feather feather-linkedin" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-<rect height="12" width="4" x="2" y="9"></rect>
-<circle cx="4" cy="4" r="2"></circle>
-</svg>
-</a>
-<a class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="#">
-<svg class="feather feather-github" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
-<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-</svg>
-</a>
-</div>
-<p class="text-slate-500 dark:text-slate-400 text-sm">© 2024 Ethan Carter. All rights reserved.</p>
-</div>
-</div>
-</footer>
-</div>
-</body></html>
+{% endblock content %}
